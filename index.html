@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reddit Client</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Reddit Lanes</h1>
+    <button id="openPopup" title="Add a subreddit">+</button>
+  </header>
+
+  <!-- All lanes are added into this box by script.js -->
+  <main id="lanes"></main>
+
+  <!-- Popup that asks for the subreddit name (hidden until + is clicked) -->
+  <div id="popup" class="hidden">
+    <div class="popup-box">
+      <p>Enter the name of a subreddit</p>
+      <input id="nameInput" placeholder="e.g. javascript">
+      <p id="popupMessage"></p>
+      <button id="addBtn">Add Subreddit</button>
+      <button id="cancelBtn" class="grey">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

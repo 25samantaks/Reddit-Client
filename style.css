@@ -1,0 +1,39 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f1f5f9; color: #1e293b; }
+
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 20px; background: #ff4500; color: #fff;
+}
+header h1 { margin: 0; font-size: 22px; }
+
+button {
+  padding: 8px 12px; border: none; border-radius: 6px;
+  background: #1e293b; color: #fff; cursor: pointer; font-size: 14px;
+}
+button:hover { opacity: 0.85; }
+button.grey { background: #64748b; }
+#openPopup { font-size: 20px; border-radius: 50%; width: 40px; height: 40px; padding: 0; }
+
+/* Lanes sit side by side and scroll sideways if there are many */
+#lanes { display: flex; gap: 15px; padding: 20px; overflow-x: auto; align-items: flex-start; }
+
+.lane { min-width: 300px; max-width: 300px; background: #fff; border-radius: 8px; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+.lane-header { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #e2e8f0; font-weight: bold; }
+.lane-header button { padding: 4px 8px; margin-left: 4px; background: #e2e8f0; color: #1e293b; }
+
+.post { display: flex; gap: 10px; padding: 10px; border-bottom: 1px solid #e2e8f0; }
+.score { min-width: 40px; text-align: center; color: #ff4500; font-weight: bold; }
+.post a { color: #1e293b; text-decoration: none; font-size: 14px; }
+.post a:hover { text-decoration: underline; }
+.author { display: block; font-size: 12px; color: #64748b; margin-top: 3px; }
+
+.message { padding: 15px; color: #64748b; font-size: 14px; }
+.message.error { color: #dc2626; }
+.notice { padding: 6px 10px; font-size: 12px; background: #fef3c7; color: #92400e; }
+
+/* Popup */
+#popup { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; }
+.hidden { display: none !important; }
+.popup-box { background: #fff; padding: 20px; border-radius: 10px; width: 300px; }
+.popup-box input { width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 8px; }
+#popupMessage { min-height: 18px; font-size: 13px; color: #dc2626; }
